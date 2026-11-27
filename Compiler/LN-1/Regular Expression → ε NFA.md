@@ -1,0 +1,5 @@
+# Regular Expression → ε NFA
+[[Index]]
+![[SCANS FROM MOBILE/regular.jpg]]
+![[SCANS FROM MOBILE/IMG_20261127_033606.jpg]]
+![[SCANS FROM MOBILE/IMG_20261127_033626.jpg]]
