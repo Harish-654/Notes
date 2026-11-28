@@ -55,8 +55,8 @@ title: IT23503 Compiler Design --- Five Units Portion
 -   [x] LR Parsers
 -   [x] Simple LR
 -   [x] Construction of SLR(1) Parsing Table
--   [ ] Canonical LR(1) Parsing Table
--   [ ] LALR(1) Parsing Table
+-   [x] Canonical LR(1) Parsing Table
+-   [x] LALR(1) Parsing Table
 -   [ ] Parser Generators
 
 ------------------------------------------------------------------------
