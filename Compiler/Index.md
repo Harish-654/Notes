@@ -43,4 +43,6 @@
 - [[Compiler/BOOK/COMPILER.pdf#page=391|Quadraple , Triple , Indirect Triple]]
 - [[Compiler/BOOK/COMPILER.pdf#page=379|Three address code arithmetic expressions]]
 - [[Compiler/BOOK/COMPILER.pdf#page=385|Three address code array references]]
+- [[Compiler/BOOK/COMPILER.pdf#page=426|Control flow statements]]
+- [[Compiler/BOOK/COMPILER.pdf#page=435|Backpatching]]
 - 
