@@ -33,4 +33,14 @@
     - [SLR(1)](https://www.youtube.com/watch?v=9qlQKpvoEJY&list=PLR4Rlu17MDY5wZS3gWYBjxvQjsKFmMZ9L&index=40&t=1m16s)
     - [Canonical LR(1) (CLR)](https://www.youtube.com/watch?v=NPFmQip8EsY&list=PLR4Rlu17MDY5wZS3gWYBjxvQjsKFmMZ9L&index=43&t=16m25s)
     - [LALR(1)](https://www.youtube.com/watch?v=xHKEfPyUzuw&list=PLR4Rlu17MDY5wZS3gWYBjxvQjsKFmMZ9L&index=46&t=11m53s)
-    
+
+
+## Lesson 3
+
+- [[Compiler/BOOK/COMPILER.pdf#page=330|SDD Desktop calculator (S-Attributed)]]
+- [[Compiler/BOOK/COMPILER.pdf#page=333|SDD Multiplaction example (L-Attributed)]]
+- [[Compiler/BOOK/COMPILER.pdf#page=344|SDT for simple expressions]]
+- [[Compiler/BOOK/COMPILER.pdf#page=391|Quadraple , Triple , Indirect Triple]]
+- [[Compiler/BOOK/COMPILER.pdf#page=379|Three address code arithmetic expressions]]
+- [[Compiler/BOOK/COMPILER.pdf#page=385|Three address code array references]]
+- 
