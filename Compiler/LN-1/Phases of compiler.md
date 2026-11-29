@@ -8,5 +8,5 @@
 6. Code Generation → Generates the assembly / machine code
 7. Machine Dependent Code Optimizer → Optimises the machine code
 
-- BOOK PAGE => [[Compiler/BOOK/COMPILER.pdf#page=29|COMPILER]]
+- BOOK PAGE => [[Compiler/BOOK/COMPILER.pdf#page=29|COMPILER]] 
  
